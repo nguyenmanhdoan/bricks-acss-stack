@@ -1,8 +1,8 @@
 # Novamira Design & Anti-AI-Slop Website Creation Workflow
 
-Aligned with **Novamira Design** (`novamira.ai/docs/`, Novamira 1.10.0+) and distilled craft standards (Design Read, Quantitative Dials, Surface Modes, Bounded Verification, Visual Richness Floor, and Measurable UX Floor) adapted strictly for **WordPress + Bricks Builder + ACSS + AT + ASE + JetEngine + SureRank** via **MCP Novamira Pro (OAuth)**.
+Aligned with **Novamira Design** (`novamira.ai/docs/`, Novamira 1.10.0+) and distilled craft standards adapted strictly for **WordPress + Bricks Builder + ACSS + AT + ASE + JetEngine + SureRank** via **Novamira Pro** (`novamira` CLI on Antigravity / MCP OAuth).
 
-> **Companion Skill Delegation (Stage 1 & Gate 1B):** Always load and execute the **`agency-web-design`** skill first during Stage 1 and Gate 1B for multi-industry visual blueprints (`industry-archetypes.md`), Vietnamese-safe font pairings & 60-30-10 color scales (`typography-and-color-vn.md`), 12 non-generic section compositions (`anti-slop-and-composition.md`), Art Director critique (`critique-and-polish.md`), and Bricks/ACSS static handoff (`bricks-acss-handoff.md`). This file governs how those approved deliverables bridge cleanly into Novamira Design and Stage 2–4 WordPress deployment.
+> **Companion Skill Delegation (Stage 1 & Gate 1B):** Always load and execute the **`bricks-design`** skill first during Stage 1 and Gate 1B for Gemini-4-optimized art direction (Law Zero — User Brief Wins & Requirement Traceability, bold non-50/50 opening screens, zero eyebrow/badge clutter, custom `image-generator` visuals, 3-size body discipline + Vietnamese-safe fonts in `typography-vn.md`, and pure ACSS/BEM handoff in `bricks-acss-handoff.md`). This file governs how those approved deliverables bridge cleanly into Novamira Design and Stage 2–4 WordPress deployment.
 
 ## 1. Phase 0 — Brief Inference Before Any Build
 

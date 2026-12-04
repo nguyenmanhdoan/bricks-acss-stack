@@ -2,6 +2,11 @@
 
 Mọi thay đổi quan trọng của bộ skill `bricks-acss-stack` được ghi nhận tại đây theo chuẩn Semantic Versioning.
 
+## [2.4.4] - 2026-12-04
+
+### Changed
+* **Chuyển sang skill đồng hành `bricks-design` (thay cho `agency-web-design`):** Cập nhật `SKILL.md` và `references/novamira-design-workflow.md` để Stage 1 và Gate 1B gọi trực tiếp [`bricks-design`](https://github.com/nguyenmanhdoan/bricks-design) (lõi Art Direction tối ưu Gemini 4 kết hợp chuẩn ACSS/BEM/Tiếng Việt 1-1).
+
 ## [2.4.3] - 2026-11-25
 
 ### Changed
